@@ -1,0 +1,40 @@
+@import "tailwindcss";
+
+@theme {
+  --color-ede-ink: #0a1628;
+  --color-ede-blue: #007db0;
+  --color-ede-blue-dark: #005a80;
+  --color-ede-teal: #008085;
+  --color-ede-red: #d11528;
+  --color-ede-sand: #f4f8fb;
+  --color-ede-mist: #c5d9e8;
+  --font-sans: Calibri, "Segoe UI", "Source Sans 3", sans-serif;
+  --font-display: Cambria, Georgia, "Times New Roman", serif;
+}
+
+@layer base {
+  html {
+    scroll-behavior: smooth;
+  }
+
+  body {
+    @apply bg-ede-sand text-ede-ink font-sans antialiased;
+  }
+
+  h1,
+  h2,
+  h3,
+  h4 {
+    font-family: var(--font-display);
+  }
+}
+
+@layer utilities {
+  .text-balance {
+    text-wrap: balance;
+  }
+
+  .gradient-ede {
+    background: linear-gradient(135deg, #007db0 0%, #008085 50%, #005a80 100%);
+  }
+}

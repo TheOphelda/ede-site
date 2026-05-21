@@ -1,0 +1,42 @@
+/* Charte digitale EDE — surcharge des couleurs institutionnelles */
+:root {
+  --bs-primary: #007db0;
+  --bs-primary-rgb: 0, 125, 176;
+  --bs-blue: #007db0;
+  --ede-green: #008085;
+  --ede-red: #d11528;
+}
+
+.btn-primary,
+.bg-primary {
+  background-color: #007db0 !important;
+  border-color: #007db0 !important;
+}
+
+a,
+.custom-highlight strong {
+  color: #007db0;
+}
+
+.text-primary {
+  color: #007db0 !important;
+}
+
+.chiffres_cles__icon i {
+  color: #008085;
+}
+
+/* Logo officiel — charte (min. 80px de largeur sur le digital) */
+.site-logo img {
+  min-width: 80px;
+  width: auto;
+  max-height: 72px;
+  height: auto;
+  object-fit: contain;
+  display: block;
+}
+
+.btn-danger,
+.custom-highlight--accent {
+  color: #d11528;
+}

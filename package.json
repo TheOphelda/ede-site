@@ -1,0 +1,26 @@
+{
+  "name": "ede-site",
+  "private": true,
+  "scripts": {
+    "prepare:mirror": "py -3 ../prepare_clone.py",
+    "patch:content": "py -3 scripts/patch-cahier-des-charges.py",
+    "dev": "node server.mjs",
+    "build": "next build",
+    "start": "cross-env NODE_ENV=production node server.mjs"
+  },
+  "dependencies": {
+    "@tailwindcss/postcss": "^4.3.0",
+    "next": "^15.1.0",
+    "postcss": "^8.5.14",
+    "react": "^19.0.0",
+    "react-dom": "^19.0.0",
+    "tailwindcss": "^4.3.0"
+  },
+  "devDependencies": {
+    "@types/node": "^22.10.0",
+    "@types/react": "^19.0.0",
+    "@types/react-dom": "^19.0.0",
+    "cross-env": "^7.0.3",
+    "typescript": "^5.7.2"
+  }
+}
